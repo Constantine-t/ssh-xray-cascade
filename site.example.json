@@ -1,0 +1,23 @@
+{
+  "entry": "192.0.2.10",
+  "exit": "198.51.100.20",
+  "ssh_port": 22,
+  "exit_ssh_port": 22,
+  "link_port": 24443,
+  "local": [
+    "ru",
+    "su",
+    "xn--p1ai",
+    "vk.com",
+    "yandex.com"
+  ],
+  "foreign": [
+    "telegram.org",
+    "t.me",
+    "huggingface.co",
+    "openai.com",
+    "api.ipify.org"
+  ],
+  "cidrs": [],
+  "geo_ru": true
+}
